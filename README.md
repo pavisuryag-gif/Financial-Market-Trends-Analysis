@@ -43,3 +43,6 @@ To organise and explore historical financial market data and present trends thro
 
 ---
 *Note: This repository presents the workbook for educational and analytical purposes. It is not investment advice.*
+## Dashboard Preview
+
+![Financial Market Trends Dashboard](Dashboard_Screenshot.webp)
